@@ -2,6 +2,8 @@
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
 
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/super-nintendo/gokinjo-boukentai)**.
+
 Mana empieza su último curso de infantil. Antes de ir al cole hay que saludar a toda la familia, incluso al pez. Y el domingo le espera una misión en la Cueva del Tiempo.
 
 [Descargar la versión 1.0](../../releases/tag/v1.0) · Super Nintendo / Super Famicom · En revisión
